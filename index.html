@@ -688,16 +688,17 @@
 </h2>
 
       <nav class="main-nav" aria-label="التنقل الرئيسي">
-        <ul>
-          <li><a href="#information">نبذة</a></li>
-          <li><a href="#qualifications">المؤهلات العسكرية</a></li>
-          <li><a href="#military-march">المسيرة العسكرية</a></li>
-          <li><a href="#after-service">ما بعد الخدمة العسكرية</a></li>
-          <li><a href="#medals">الأوسمة والشارات</a></li>
-          <li><a href="#Military-culture">الموسوعة العسكرية والمعرفية</a></li>
-          <li><a href="#gallery">صور من الأرشيف</a></li>
-        </ul>
-      </nav>
+  <ul>
+    <li><a href="#information">نبذة</a></li>
+    <li><a href="#qualifications">المؤهلات العسكرية</a></li>
+    <li><a href="#military-march">المسيرة العسكرية</a></li>
+    <li><a href="#after-service">ما بعد الخدمة العسكرية</a></li>
+    <li><a href="#medals">الأوسمة والشارات</a></li>
+    <li><a href="#Military-culture">الموسوعة العسكرية والمعرفية</a></li>
+    <li><a href="#historical-films">الأفلام التاريخية</a></li>
+    <li><a href="#gallery">صور من الأرشيف</a></li>
+  </ul>
+</nav>
     </div>
   </header>
 
@@ -1456,31 +1457,198 @@
     </figure>
   </div>
 
-<section dir="rtl" aria-labelledby="film-title"
-  style="max-width:800px;margin:30px auto;padding:25px;
-  box-sizing:border-box;text-align:center;background:#f6f8f5;
-  border:1px solid #dce3d8;border-radius:12px;font-family:inherit;">
+<style>
+  #historical-films,
+  #historical-films * {
+    box-sizing: border-box;
+  }
 
-  <h2 id="film-title"
-    style="margin:0 0 10px;color:#24452c;font-size:24px;">
-    فيلم عيون المدفعية
-  </h2>
+  #historical-films {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    text-align: center;
+    background: #f6f8f5;
+    border: 1px solid #dce3d8;
+    border-radius: 12px;
+    font-family: inherit;
+    color: #333;
+    line-height: 1.8;
+  }
 
-  <p style="margin:0 0 20px;color:#444;font-size:19px;line-height:1.8;">
-    النداء الأخير من قلب الكرامة
-  </p>
+  #historical-films h2,
+  #historical-films h3,
+  #historical-films h4 {
+    color: #24452c;
+  }
 
-  <a href="https://www.facebook.com/share/v/1HYL9ZMXK5/"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="مشاهدة فيلم عيون المدفعية على فيسبوك — يفتح في نافذة جديدة"
-    style="display:inline-block;max-width:100%;box-sizing:border-box;
-    padding:12px 24px;background:#24452c;color:#fff;
-    border-radius:8px;text-decoration:none;font-size:17px;
-    font-weight:bold;line-height:1.7;">
-    مشاهدة الفيلم على فيسبوك
-  </a>
+  #historical-films h2 {
+    margin: 0 0 22px;
+    font-size: 24px;
+  }
 
+  #historical-films h3 {
+    margin: 0 0 8px;
+    font-size: 22px;
+  }
+
+  #historical-films h4 {
+    margin: 0 0 8px;
+    font-size: 19px;
+  }
+
+  #historical-films p {
+    margin: 0 0 18px;
+    font-size: 17px;
+  }
+
+  #historical-films .film-card {
+    padding: 22px;
+    background: #fff;
+    border: 1px solid #dce3d8;
+    border-radius: 10px;
+  }
+
+  #historical-films .film-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  #historical-films .film-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    min-height: 48px;
+    padding: 12px 22px;
+    border-radius: 8px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 1.7;
+  }
+
+  #historical-films .film-facebook {
+    background: #24452c;
+  }
+
+  #historical-films .film-youtube {
+    background: #b91c1c;
+  }
+
+  #historical-films .film-link:hover {
+    filter: brightness(0.9);
+  }
+
+  #historical-films .film-link:focus-visible {
+    outline: 3px solid #926515;
+    outline-offset: 4px;
+  }
+
+  #historical-films .film-series {
+    margin-top: 26px;
+    padding-top: 24px;
+    border-top: 1px solid #dce3d8;
+  }
+
+  #historical-films .film-parts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+  }
+
+  #historical-films .film-part {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+  }
+
+  #historical-films .film-part .film-link {
+    margin-top: auto;
+  }
+
+  @media (max-width: 560px) {
+    #historical-films {
+      padding: 18px;
+    }
+
+    #historical-films .film-parts {
+      grid-template-columns: 1fr;
+    }
+
+    #historical-films .film-actions .film-link {
+      width: 100%;
+    }
+  }
+</style>
+
+<section id="historical-films" dir="rtl" aria-labelledby="film-title">
+  <h2 id="film-title">أفلام تاريخية ووثائقية</h2>
+
+  <!-- فيلم عيون المدفعية -->
+  <article class="film-card" aria-labelledby="karameh-film-title">
+    <h3 id="karameh-film-title">فيلم عيون المدفعية</h3>
+    <p>النداء الأخير من قلب الكرامة</p>
+
+    <div class="film-actions">
+      <a class="film-link film-facebook"
+         href="https://www.facebook.com/share/v/1HYL9ZMXK5/"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="مشاهدة فيلم عيون المدفعية على فيسبوك — يفتح في نافذة جديدة">
+        مشاهدة على فيسبوك
+      </a>
+
+      <a class="film-link film-youtube"
+         href="https://youtu.be/0K1J11NrhXI"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="مشاهدة فيلم عيون المدفعية على يوتيوب — يفتح في نافذة جديدة">
+        مشاهدة على يوتيوب
+      </a>
+    </div>
+  </article>
+
+  <!-- سلسلة بارباروسا وما بعدها -->
+  <section class="film-series" aria-labelledby="barbarossa-series-title">
+    <h3 id="barbarossa-series-title">بارباروسا وما بعدها</h3>
+    <p>الجبهة الشرقية — <bdi dir="ltr">1941–1945</bdi></p>
+
+    <div class="film-parts">
+      <article class="film-card film-part"
+               aria-labelledby="barbarossa-part-one">
+        <h4 id="barbarossa-part-one">الجزء الأول</h4>
+        <p>من بارباروسا إلى أبواب موسكو</p>
+
+        <a class="film-link film-youtube"
+           href="https://youtu.be/DqHlxwk_WDo"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="مشاهدة بارباروسا وما بعدها — الجزء الأول على يوتيوب — يفتح في نافذة جديدة">
+          مشاهدة على يوتيوب
+        </a>
+      </article>
+
+      <article class="film-card film-part"
+               aria-labelledby="barbarossa-part-two">
+        <h4 id="barbarossa-part-two">الجزء الثاني: معركة موسكو</h4>
+        <p>من أبواب العاصمة إلى مشارف ستالينغراد</p>
+
+        <a class="film-link film-youtube"
+           href="https://youtu.be/UsvhfPoETc0"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="مشاهدة بارباروسا وما بعدها — الجزء الثاني: معركة موسكو على يوتيوب — يفتح في نافذة جديدة">
+          مشاهدة على يوتيوب
+        </a>
+      </article>
+    </div>
+  </section>
 </section>
 
 
